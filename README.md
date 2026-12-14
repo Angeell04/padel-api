@@ -1,5 +1,10 @@
 # Examen: API de reservas de pádel (código base)
 
+## Enlaces
+- **Repositorio de GitHub:** https://github.com/Angeell04/padel-api
+- **Backend desplegado (Render):** https://padel-api-xjyc.onrender.com
+- **Comprobación de salud (`/health`):** https://padel-api-xjyc.onrender.com/health
+
 Proyecto base en Node + Express + TypeScript con **MongoDB** (Mongoose), con la misma organización que la API de CrossFit de clase.
 **Lee el enunciado (Word) antes de empezar.**
 
